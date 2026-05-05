@@ -1,0 +1,13 @@
+# Airflow
+logs/
+plugins/
+airflow.db
+airflow-worker.pid
+
+# Python & Spark
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Docker
+.env
